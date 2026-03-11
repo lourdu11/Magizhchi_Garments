@@ -1,0 +1,5 @@
+AddType application/x-httpd-php .php .htm
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+</IfModule>
